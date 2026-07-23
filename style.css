@@ -1,7 +1,9 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+/* Basic Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -152,16 +154,17 @@ button:hover {
   box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
 }
 
-/* Responsive */
-@media (max-width: 480px) {
-  .quiz-container {
-    padding: 20px;
-  }
+/* RESPONSIVE DESGIN */
+@media (max-width: 500px){
+    /* when we hit 500px and below, implement the styles below */
+    .screen{
+        padding: 1rem;
+    }
 
-  #start-screen h1,
-  #result-screen h1 {
-    font-size: 2rem;
-  }
+
+#start-screen h1{
+   font-size: 2rem;
+}
 
   .question {
     font-size: 1.1rem;
